@@ -105,7 +105,7 @@ const i18n = {
     proEyebrow: "MarV Route Pro",
     proTitle: "Cleaner reports, safer data, better cost tracking.",
     proBody: "Everything in the free app, plus the tools that make monthly close effortless.",
-    pro1: "Unlimited PDF and CSV reports",
+    pro1: "PDF and CSV report export",
     pro2: "Cloud backup",
     pro3: "Fuel summaries in reports",
     pro4: "Monthly close checklist",
@@ -125,16 +125,16 @@ const i18n = {
     faqQ4: "Which mileage rates does it use?",
     faqA4:
       "For the US, the IRS standard mileage rate: 72.5¢ per mile for January–June 2026 and 76¢ per mile from July 1, 2026. The amount is an estimate of the standard-rate deduction — if you use that rate you can't also deduct fuel or repairs, though business parking and tolls still count. For Canada the app applies no rate: self-employed drivers claim actual vehicle expenses by the business share of their kilometers, so MarV Route keeps the kilometer log and leaves the amount to you or your accountant. None of this is tax advice.",
-    faqQ5: "How much will Pro cost?",
+    faqQ5: "How much does Pro cost?",
     faqA5:
-      "Pricing isn't final yet, and nothing is charged today: until paid plans launch, Pro features can be switched on for free in the app. Trip tracking, manual trips, and on-screen reports stay free for everyone; PDF and CSV export, cloud backup, auto detection, and the other features marked Pro will need a subscription once it launches.",
+      "MarV Route Pro is a monthly or yearly subscription with a 7-day free trial for new subscribers. When the trial ends, the price of your plan is charged automatically unless you cancel before it ends. The subscription then renews every month or every year until you cancel in the App Store or Google Play. The current price is shown there before you confirm. Trip tracking, manual trips, fuel and expense records, and on-screen reports stay free for everyone; PDF and CSV export, cloud backup, auto detection, and the other features marked Pro need a subscription.",
     faqQ6: "When does it launch?",
     faqA6:
       "MarV Route is in the final stretch before release on the App Store and Google Play, and it will be available to everyone from day one. Leave your email below and we'll tell you the moment it's live.",
     downloadEyebrow: "Stay in the loop",
     downloadTitle: "Know the moment MarV Route is out.",
     downloadBody:
-      "MarV Route is coming to the App Store and Google Play, free for everyone from day one. Leave your email and we'll send a single message on launch day — no newsletter, no spam.",
+      "MarV Route is coming to the App Store and Google Play. The core app is free, and MarV Route Pro is an optional subscription. Leave your email and we'll send a single message on launch day — no newsletter, no spam.",
     formName: "Name",
     formNamePh: "Your name",
     formEmail: "Email",
@@ -168,7 +168,7 @@ const i18n = {
     heroEyebrow: "Облік пробігу для реальних робочих днів",
     heroTitle: "Кожна робоча миля врахована. Усе готове до податкового сезону.",
     heroBody:
-      "MarV Route автоматично визначає поїздки, веде чіткий журнал робочих миль і кілометрів, оцінює відрахування за пробіг у США за стандартною ставкою IRS, веде облік пального та витрат на авто й експортує звіти PDF або CSV, які сподобаються вашому бухгалтеру.",
+      "MarV Route автоматично виявляє поїздки, веде чіткий журнал робочих миль і кілометрів, оцінює відрахування за пробіг у США за стандартною ставкою IRS, веде облік пального та витрат на авто й експортує звіти PDF або CSV, які сподобаються вашому бухгалтеру.",
     heroCtaPrimary: "Повідомити про запуск",
     heroCtaSecondary: "Що відстежує додаток",
     storeSoon: "Незабаром у",
@@ -180,9 +180,9 @@ const i18n = {
     featuresTitle: "Повний запис ваших поїздок — а не просто маршрут на карті.",
     featuresBody:
       "MarV Route — це помічник з обліку пробігу та витрат для тих, хто їздить по роботі: доставка, таксі, виїзні послуги чи звичайні робочі милі, для яких потрібен чіткий облік на час сплати податків.",
-    feat1Title: "Автоматичне визначення поїздок",
+    feat1Title: "Автоматичне виявлення поїздок",
     feat1Body:
-      "Їдьте як завжди — поїздки визначаються й записуються у фоні, а живе відстеження можна запустити вручну будь-коли.",
+      "Їдьте як завжди — поїздки виявляються й записуються у фоні, а живе відстеження можна запустити вручну будь-коли.",
     feat2Title: "Перевірка перед експортом",
     feat2Body:
       "Виявлені поїздки потрапляють до вхідних на перевірку, щоб ви підтвердили: робоча чи особиста, мету й платформу, перш ніж вони потраплять у звіт.",
@@ -208,7 +208,7 @@ const i18n = {
     howTitle: "Їдьте. Перевірте. Експортуйте. Готово.",
     how1Title: "Їдьте",
     how1Body:
-      "Авто-визначення записує поїздки у фоні — або торкніться «Почати поїздку» для живого відстеження з картою.",
+      "Авто-виявлення записує поїздки у фоні — або торкніться «Почати поїздку» для живого відстеження з картою.",
     how2Title: "Перевірте",
     how2Body:
       "Перегляньте вхідні на перевірку: робоча чи особиста, платформа, мета. Робочий режим зробить більшу частину за вас.",
@@ -243,17 +243,17 @@ const i18n = {
     proEyebrow: "MarV Route Pro",
     proTitle: "Чистіші звіти, надійніші дані, кращий облік витрат.",
     proBody: "Усе з безкоштовного додатку, а також інструменти, що роблять закриття місяця легким.",
-    pro1: "Необмежені звіти PDF та CSV",
+    pro1: "Експорт звітів у PDF і CSV",
     pro2: "Резервна копія в хмарі",
     pro3: "Підсумки пального у звітах",
     pro4: "Чекліст закриття місяця",
-    pro5: "Авто-визначення поїздок",
+    pro5: "Авто-виявлення поїздок",
     pro6: "Нагадування про обслуговування",
     faqEyebrow: "Питання",
     faqTitle: "Що водії питають перед встановленням.",
-    faqQ1: "Чи розряджає визначення поїздок батарею?",
+    faqQ1: "Чи розряджає виявлення поїздок батарею?",
     faqA1:
-      "Так, поки воно ввімкнене. Авто-визначення тримає ввімкненим GPS високої точності й показує сповіщення весь час, поки стежить за поїздками, тож витрачає батарею приблизно як навігатор. На довгих змінах тримайте телефон на зарядці — або залиште авто-визначення вимкненим і торкайтеся «Почати поїздку», коли їдете.",
+      "Так, поки воно ввімкнене. Авто-виявлення тримає ввімкненим GPS високої точності й показує сповіщення весь час, поки стежить за поїздками, тож витрачає батарею приблизно як навігатор. На довгих змінах тримайте телефон на зарядці — або залиште авто-виявлення вимкненим і торкайтеся «Почати поїздку», коли їдете.",
     faqQ2: "Чи приватні мої дані поїздок?",
     faqA2:
       "Ваші поїздки та витрати зберігаються на вашому пристрої. Якщо ви ввійшли в акаунт і користуєтеся резервною копією в хмарі, копія — без детальних GPS-треків — зберігається у вашому акаунті, щоб її можна було відновити на новому телефоні. Ми не продаємо ваші дані, і вони ніколи не потрапляють до рекламодавців.",
@@ -263,16 +263,16 @@ const i18n = {
     faqQ4: "Які ставки пробігу використовуються?",
     faqA4:
       "Для США — стандартна ставка IRS: 72,5¢ за милю за січень–червень 2026 і 76¢ за милю з 1 липня 2026. Сума в додатку — це оцінка відрахування за стандартною ставкою: якщо ви користуєтеся нею, окремо відраховувати пальне чи ремонт не можна, а от паркування і платні дороги під час робочих поїздок — можна. Для Канади ставка не застосовується: самозайняті водії заявляють фактичні витрати на авто відповідно до частки робочих кілометрів, тому MarV Route веде журнал кілометрів, а суму визначаєте ви або ваш бухгалтер. Усе це не є податковою консультацією.",
-    faqQ5: "Скільки коштуватиме Pro?",
+    faqQ5: "Скільки коштує Pro?",
     faqA5:
-      "Ціни ще не остаточні, і зараз нічого не списується: поки платні плани не запущено, функції Pro можна безкоштовно ввімкнути в додатку. Відстеження поїздок, ручні поїздки та звіти на екрані залишаються безкоштовними для всіх; експорт PDF і CSV, резервна копія в хмарі, авто-визначення та інші функції з позначкою Pro потребуватимуть підписки після її запуску.",
+      "MarV Route Pro — це місячна або річна підписка із 7-денним безкоштовним пробним періодом для нових підписників. Коли пробний період закінчується, вартість вашого тарифу списується автоматично, якщо ви не скасуєте підписку до його завершення. Далі підписка поновлюється щомісяця або щороку, доки ви не скасуєте її в App Store або Google Play. Поточну ціну показано там до підтвердження покупки. Відстеження поїздок, ручні поїздки, записи про пальне й витрати та звіти на екрані залишаються безкоштовними для всіх; для експорту PDF і CSV, резервної копії в хмарі, авто-виявлення та інших функцій із позначкою Pro потрібна підписка.",
     faqQ6: "Коли реліз?",
     faqA6:
       "MarV Route на фінішній прямій перед виходом в App Store і Google Play, і від першого дня буде доступний усім. Залиште email нижче — ми повідомимо, щойно він з'явиться.",
     downloadEyebrow: "Будьте в курсі",
     downloadTitle: "Дізнайтеся, щойно MarV Route вийде.",
     downloadBody:
-      "MarV Route готується до виходу в App Store і Google Play — безкоштовно для всіх від першого дня. Залиште email, і ми надішлемо один лист у день запуску. Жодних розсилок і спаму.",
+      "MarV Route готується до виходу в App Store і Google Play. Основні функції безкоштовні, а MarV Route Pro — необов'язкова підписка. Залиште email, і ми надішлемо один лист у день запуску. Жодних розсилок і спаму.",
     formName: "Ім'я",
     formNamePh: "Ваше ім'я",
     formEmail: "Email",
