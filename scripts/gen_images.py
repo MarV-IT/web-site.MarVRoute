@@ -1,10 +1,10 @@
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = r"C:\Users\march\Documents\Codex\2026-05-31\new-chat\web-site-route"
+# Generates assets/og-image.png only. The gallery screenshots in assets/screens
+# are real captures from the app and must not be regenerated.
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS = os.path.join(ROOT, "assets")
-SCREENS = os.path.join(ASSETS, "screens")
-os.makedirs(SCREENS, exist_ok=True)
 
 INK = (8, 19, 29)
 INK2 = (14, 42, 51)
@@ -70,28 +70,3 @@ for c in chips:
     x += tw + 44 + 18
 og.save(os.path.join(ASSETS, "og-image.png"), "PNG")
 print("og-image.png", og.size)
-
-# ---------- placeholder screens ----------
-screens = [
-    ("home.png", "Home"),
-    ("trips.png", "Trips"),
-    ("reports.png", "Reports"),
-    ("add-trip.png", "Add trip"),
-]
-sw, sh = 360, 760
-for fname, label in screens:
-    s = vgradient(sw, sh, (14, 20, 22), (10, 15, 17))
-    sd = ImageDraw.Draw(s)
-    # status bar dots
-    sd.text((22, 22), "10:47", font=load_font(20, True), fill=(210, 220, 224))
-    ic2 = icon.resize((96, 96))
-    s.paste(ic2, ((sw - 96)//2, 250), ic2)
-    f = load_font(30, True)
-    tw = sd.textlength(label, font=f)
-    sd.text(((sw - tw)//2, 372), label, font=f, fill=(222, 227, 230))
-    hint = "Replace with a real screenshot"
-    fh = load_font(17)
-    tw2 = sd.textlength(hint, font=fh)
-    sd.text(((sw - tw2)//2, 416), hint, font=fh, fill=(120, 138, 146))
-    s.save(os.path.join(SCREENS, fname), "PNG")
-    print("screen", fname, s.size)
