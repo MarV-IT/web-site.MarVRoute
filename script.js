@@ -74,10 +74,10 @@ const i18n = {
     how3Body:
       "Pick a date range and send a PDF or CSV with mileage, fuel, parking, and tolls straight to your accountant.",
     rateUsa: "USA · IRS standard rate",
-    rateUsaNote: "from July 1, 2026; $0.725 before",
+    rateUsaNote: "from January 1, 2027; $0.76 before",
     rateCanada: "Canada · kilometer log",
     rateCanadaValue: "Business km <em>logged trip by trip</em>",
-    rateNote: "US amounts are estimates at the IRS standard mileage rate. In Canada the app logs kilometers only, because self-employed drivers claim actual vehicle expenses. Not tax advice.",
+    rateNote: "US amounts are estimates at the IRS standard mileage rate. The app needs an update to apply the 2027 rate: until it is installed, trips from January 1, 2027 are still valued at $0.76 a mile. In Canada the app logs kilometers only, because self-employed drivers claim actual vehicle expenses. Not tax advice.",
     screensEyebrow: "Inside the app",
     screensTitle: "Real screens, real driving data.",
     screensBody:
@@ -120,7 +120,7 @@ const i18n = {
       "Yes. Tracking, logging, and reports all work without a connection. Maps and address lookup need the internet, and cloud backup runs the next time you're online.",
     faqQ4: "Which mileage rates does it use?",
     faqA4:
-      "For the US, the IRS standard mileage rate: 72.5¢ per mile for January–June 2026 and 76¢ per mile from July 1, 2026. The amount is an estimate of the standard-rate deduction — if you use that rate you can't also deduct fuel or repairs, though business parking and tolls still count. For Canada the app applies no rate: self-employed drivers claim actual vehicle expenses by the business share of their kilometers, so MarV Route keeps the kilometer log and leaves the amount to you or your accountant. None of this is tax advice.",
+      "For the US, the IRS standard mileage rate in force on the date of each trip: 72.5¢ per mile for January–June 2026, 76¢ for July–December 2026 and 76.5¢ from January 1, 2027. The app needs an update to apply the 2027 rate: until it is installed, trips from January 1, 2027 are still estimated at 76¢. The amount is an estimate of the standard-rate deduction — if you use that rate you can't also deduct fuel or repairs, though business parking and tolls still count. For Canada the app applies no rate: self-employed drivers claim actual vehicle expenses by the business share of their kilometers, so MarV Route keeps the kilometer log and leaves the amount to you or your accountant. None of this is tax advice.",
     faqQ5: "How much does Pro cost?",
     faqA5:
       "MarV Route Pro is a monthly or yearly subscription with a 7-day free trial for new subscribers. When the trial ends, the price of your plan is charged automatically unless you cancel before it ends. The subscription then renews every month or every year until you cancel in the App Store or Google Play. The current price is shown there before you confirm. Trip tracking, manual trips, fuel and expense records, and on-screen reports stay free for everyone; PDF and CSV export, cloud backup, auto detection, and the other features marked Pro need a subscription.",
@@ -198,10 +198,10 @@ const i18n = {
     how3Body:
       "Оберіть період і надішліть PDF чи CSV з пробігом, пальним, паркуванням і зборами прямо бухгалтеру.",
     rateUsa: "США · стандартна ставка IRS",
-    rateUsaNote: "з 1 липня 2026; до того $0.725",
+    rateUsaNote: "з 1 січня 2027; до того $0.76",
     rateCanada: "Канада · журнал кілометрів",
     rateCanadaValue: "Робочі км <em>запис кожної поїздки</em>",
-    rateNote: "Суми для США — оцінки за стандартною ставкою IRS. У Канаді додаток веде лише облік кілометрів, бо самозайняті водії заявляють фактичні витрати на авто. Це не податкова консультація.",
+    rateNote: "Суми для США — оцінки за стандартною ставкою IRS. Щоб рахувати за ставкою 2027 року, додатку потрібне оновлення: поки його не встановлено, поїздки з 1 січня 2027 оцінюються за $0.76 за милю. У Канаді додаток веде лише облік кілометрів, бо самозайняті водії заявляють фактичні витрати на авто. Це не податкова консультація.",
     screensEyebrow: "Усередині додатку",
     screensTitle: "Справжні екрани, справжні дані поїздок.",
     screensBody:
@@ -244,7 +244,7 @@ const i18n = {
       "Так. Відстеження, облік і звіти працюють без з'єднання. Для карт і пошуку адрес потрібен інтернет, а резервна копія в хмарі створюється, щойно ви знову онлайн.",
     faqQ4: "Які ставки пробігу використовуються?",
     faqA4:
-      "Для США — стандартна ставка IRS: 72,5¢ за милю за січень–червень 2026 і 76¢ за милю з 1 липня 2026. Сума в додатку — це оцінка відрахування за стандартною ставкою: якщо ви користуєтеся нею, окремо відраховувати пальне чи ремонт не можна, а от паркування і платні дороги під час робочих поїздок — можна. Для Канади ставка не застосовується: самозайняті водії заявляють фактичні витрати на авто відповідно до частки робочих кілометрів, тому MarV Route веде журнал кілометрів, а суму визначаєте ви або ваш бухгалтер. Усе це не є податковою консультацією.",
+      "Для США — стандартна ставка IRS, чинна на дату кожної поїздки: 72,5¢ за милю за січень–червень 2026, 76¢ за липень–грудень 2026 і 76,5¢ з 1 січня 2027. Щоб рахувати за ставкою 2027 року, додатку потрібне оновлення: поки його не встановлено, поїздки з 1 січня 2027 оцінюються за 76¢. Сума в додатку — це оцінка відрахування за стандартною ставкою: якщо ви користуєтеся нею, окремо відраховувати пальне чи ремонт не можна, а от паркування і платні дороги під час робочих поїздок — можна. Для Канади ставка не застосовується: самозайняті водії заявляють фактичні витрати на авто відповідно до частки робочих кілометрів, тому MarV Route веде журнал кілометрів, а суму визначаєте ви або ваш бухгалтер. Усе це не є податковою консультацією.",
     faqQ5: "Скільки коштує Pro?",
     faqA5:
       "MarV Route Pro — це місячна або річна підписка із 7-денним безкоштовним пробним періодом для нових підписників. Коли пробний період закінчується, вартість вашого тарифу списується автоматично, якщо ви не скасуєте підписку до його завершення. Далі підписка поновлюється щомісяця або щороку, доки ви не скасуєте її в App Store або Google Play. Поточну ціну показано там до підтвердження покупки. Відстеження поїздок, ручні поїздки, записи про пальне й витрати та звіти на екрані залишаються безкоштовними для всіх; для експорту PDF і CSV, резервної копії в хмарі, авто-виявлення та інших функцій із позначкою Pro потрібна підписка.",
