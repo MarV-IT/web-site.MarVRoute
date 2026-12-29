@@ -25,8 +25,8 @@ const legalI18n = {
     eyebrowLegal: "Legal",
     eyebrowSupport: "Support",
     langNote: "<span lang=\"fr\">Version française\u00a0: <a href=\"?lang=fr\" hreflang=\"fr\">lire ce document en français</a>.</span>",
-    mailLabel: "✉️ Mail:",
-    postalAddress: "MarV Space, 5212 S. Missoula Way, Boise, ID 83709, USA",
+    locationLabel: "📍 Location:",
+    locationText: "MarV Space, Boise, ID 83709, USA",
 
     // ── Privacy page ──
     p_docTitle: "Privacy Policy | MarV Route",
@@ -240,8 +240,8 @@ const legalI18n = {
     eyebrowLegal: "Правова інформація",
     eyebrowSupport: "Підтримка",
     langNote: "<span lang=\"fr\">Version française\u00a0: <a href=\"?lang=fr\" hreflang=\"fr\">lire ce document en français</a>.</span>",
-    mailLabel: "✉️ Поштова адреса:",
-    postalAddress: "MarV Space, 5212 S. Missoula Way, Boise, ID 83709, США",
+    locationLabel: "📍 Місцезнаходження:",
+    locationText: "MarV Space, Boise, ID 83709, США",
 
     // ── Privacy page ──
     p_docTitle: "Політика конфіденційності | MarV Route",
@@ -455,8 +455,8 @@ const legalI18n = {
     eyebrowLegal: "Mentions légales",
     eyebrowSupport: "Assistance",
     langNote: "<span lang=\"en\">English version: <a href=\"?lang=en\" hreflang=\"en\">read this document in English</a>.</span>",
-    mailLabel: "✉️ Adresse postale\u00a0:",
-    postalAddress: "MarV Space, 5212 S. Missoula Way, Boise, ID 83709, États-Unis",
+    locationLabel: "📍 Lieu\u00a0:",
+    locationText: "MarV Space, Boise, ID 83709, États-Unis",
 
     // ── Privacy page ──
     p_docTitle: "Politique de confidentialité | MarV Route",

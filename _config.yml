@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll. The files below are needed only in
+# the repository and must not be published on marvroute.com.
+exclude:
+  - README.md
+  - scripts
