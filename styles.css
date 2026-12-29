@@ -886,15 +886,17 @@ p {
   margin: 0;
 }
 
-@media (max-width: 1180px) {
-  .feature-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  /* Next to the two rates the note would be a narrow column, so it gets a row of its own. */
+/* Next to the two rates the note would be a narrow column, so it gets a row of its own. */
+@media (max-width: 1400px) {
   .rate-strip p {
     grid-column: 1 / -1;
     text-align: left;
+  }
+}
+
+@media (max-width: 1180px) {
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
